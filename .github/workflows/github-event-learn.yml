@@ -1,17 +1,13 @@
-name: Workflow Trigger Events
+name: Push Trigger Practice
 
-on: 
-  push:
-     branches:
-          -  main
+on:
+   push:
 
-jobs:
-  trigger-check:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Display branch information
-        run: |
-          echo "Workflow triggered on main!"
-          echo "Branch: ${{ github.ref_name }}"
-          echo "Event: ${{ github.event_name }}"
+job:
+   trigger-check:
+        runs-on: ubuntu-latest
+
+        steps:
+          - run: echo " Workflow triggered successfully! "
+
     
