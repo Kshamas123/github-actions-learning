@@ -3,7 +3,7 @@ name: Push Trigger Practice
 on:
    push:
 
-job:
+jobs:
    trigger-check:
         runs-on: ubuntu-latest
 
