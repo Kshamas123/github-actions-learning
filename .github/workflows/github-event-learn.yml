@@ -11,7 +11,7 @@ jobs:
     steps:
       - name: Display branch information
         run: |
-          echo "Workflow triggered!"
+          echo "Workflow triggered on main!"
           echo "Branch: ${{ github.ref_name }}"
           echo "Event: ${{ github.event_name }}"
     
